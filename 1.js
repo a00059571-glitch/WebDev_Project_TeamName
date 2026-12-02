@@ -7,22 +7,18 @@ function validateForm() {
 
   if (x === "") {
     alert("Name required");
-    return;
   }
 
   if (y === "") {
     alert("Email required");
-    return;
   }
 
   if (a === "") {
     alert("Phone number required");
-    return;
   }
 
   if (z === "") {
     alert("Message required");
-    return;
   }
   console.log(x);
 }
