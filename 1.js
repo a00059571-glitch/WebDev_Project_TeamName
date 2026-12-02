@@ -20,5 +20,12 @@ function validateForm() {
   if (z === "") {
     alert("Message required");
   }
-  console.log(x);
+  
+  else{
+    // validating email format using a simple regular expression
+    let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      alert("Please enter a valid email address");
+    }
+  }
 }
